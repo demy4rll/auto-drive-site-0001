@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AutoDrive - Contacto</title>
+<link rel="stylesheet" href="estilos.css">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background-color: #000;
+    padding: 20px;
+}
+
+h1 {
+    color: #ff4500;
+    font-size: 40px;
+}
+
+nav {
+    background-color: #222;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ff4500;
+}
+
+#intro {
+    padding: 40px 20px;
+}
+
+#intro p {
+    color: #ff4500;
+    font-size: 20px;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    height: 120px;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #e03e00;
+}
+
+section {
+    padding: 20px;
+}
+
+footer {
+    background-color: #000;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>AutoDrive - Contacto</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Página Inicial</a></li>
+<li><a href="esportivos.html">Esportivos</a></li>
+<li><a href="eletricos.html">Elétricos</a></li>
+<li><a href="classicos.html">Clássicos</a></li>
+<li><a href="creditos.html">Créditos</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section id="intro">
+<h2>Fale Connosco</h2>
+<p>Se tiveres dúvidas ou sugestões, preenche o formulário abaixo.</p>
+</section>
+
+<section>
+<h2>Formulário de Contacto</h2>
+<div class="contact-form">
+<form action="#" method="post">
+<label for="nome">Nome:</label>
+<input type="text" id="nome" name="nome" placeholder="O teu nome" required>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="O teu email" required>
+
+<label for="mensagem">Mensagem:</label>
+<textarea id="mensagem" name="mensagem" placeholder="Escreve a tua mensagem aqui" required></textarea>
+
+<button type="submit">Enviar</button>
+</form>
+</div>
+</section>
+
+<section>
+<h2>Contactos Diretos</h2>
+<p>Email: <a href="mailto:contacto@autodrive.com" style="color:white;">contacto@autodrive.com</a></p>
+<p>Telefone: <span style="color:white;">+351 912 345 678</span></p>
+</section>
+
+</main>
+
+<footer>
+<p>2026</p>
+</footer>
+
+</body>
+</html>

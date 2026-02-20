@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AutoDrive - Carros Elétricos</title>
+<link rel="stylesheet" href="estilos.css">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #111 0%, #222 100%);
+    color: white;
+    text-align: center;
+}
+
+header {
+    background-color: #000;
+    padding: 20px;
+}
+
+h1 {
+    color: #00ffcc;
+    font-size: 40px;
+}
+
+nav {
+    background-color: #222;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00ffcc;
+}
+
+#intro {
+    padding: 40px 20px;
+}
+
+#intro p {
+    color: #00ffcc;
+    font-size: 20px;
+}
+
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.car-item {
+    width: 300px;
+    max-width: 90%;
+    background-color: rgba(0, 255, 204, 0.05);
+    border-radius: 10px;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.car-item:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 255, 204, 0.6);
+}
+
+.car-item img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.car-item p {
+    margin: 10px;
+    font-size: 16px;
+    color: #ccc;
+}
+
+section {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: #000;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.brand-links a {
+    color: #00ffcc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.brand-links a:hover {
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AutoDrive - Carros Elétricos</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="esportivos.html">Esportivos</a></li>
+        <li><a href="classicos.html">Clássicos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="creditos.html">Créditos</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="intro">
+    <h2>Inovação e Sustentabilidade</h2>
+    <p>Descobre os carros elétricos mais avançados e ecológicos do mercado.</p>
+</section>
+
+<section>
+    <h2>Galeria de Carros Elétricos</h2>
+
+    <div class="image-gallery">
+
+        <div class="car-item">
+            <img src="tesla.jpg" alt="Tesla Model S">
+            <p><strong>Tesla Model S</strong> – Autonomia elevada, tecnologia avançada e aceleração impressionante 100% elétrica.</p>
+        </div>
+
+        <div class="car-item">
+            <img src="BMW i5.jpg" alt="BMW i5">
+            <p><strong>BMW i5</strong> – Sedan elétrico de luxo com desempenho dinâmico e design moderno.</p>
+        </div>
+
+        <div class="car-item">
+            <img src="byd.jpg" alt="BYD Seal">
+            <p><strong>BYD Seal</strong> – Marca inovadora com excelente autonomia e tecnologia de baterias avançada.</p>
+        </div>
+
+        <div class="car-item">
+            <img src="tycan.jpg" alt="Porsche Taycan">
+            <p><strong>Porsche Taycan</strong> – Desempenho desportivo aliado à mobilidade elétrica premium.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Marcas Icónicas</h2>
+    <p class="brand-links" style="font-size:18px;">
+        <a href="https://www.tesla.com" target="_blank">Tesla</a> |
+        <a href="https://www.bmw.com" target="_blank">BMW</a> |
+        <a href="https://www.byd.com" target="_blank">BYD</a> |
+        <a href="https://www.porsche.com" target="_blank">Porsche</a>
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>Projeto Escolar 2026 - Carros Elétricos</p>
+</footer>
+
+</body>
+</html>
